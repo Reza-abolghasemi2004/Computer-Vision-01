@@ -3,7 +3,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 
-DATA, OUT = "data", "outputs"          # configurable paths
+DATA, OUT = r"C:\Users\Reza\Desktop\Computer-Vision-01\data", r"outputs"          # configurable paths
 os.makedirs(OUT, exist_ok=True)
 
 def load(name, flags=cv2.IMREAD_COLOR):
