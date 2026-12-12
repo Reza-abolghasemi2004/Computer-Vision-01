@@ -4,6 +4,7 @@ gray = cv2.cvtColor(load("Peppers.png"), cv2.COLOR_BGR2GRAY)
 
 def change_contrast(g, a):
     m = g.mean()
+    print(m)
     return to_u8(m + a * (g.astype(np.float64) - m))   # linear stretch around the mean
 
 variants = [("Original", gray), ("High contrast a=1.5", change_contrast(gray, 1.5)),
